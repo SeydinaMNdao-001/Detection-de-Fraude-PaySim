@@ -1,13 +1,15 @@
-# Environnement Python
+# Environnement virtuel
 venv/
+.venv/
+
+# Données (trop lourdes pour GitHub, à télécharger sur Kaggle)
+ML/mobile_money.csv
+*.csv
+
+# Python
 __pycache__/
 *.pyc
-
-# Données volumineuses
-ML/mobile_money.csv
-
-# Modèles entraînés volumineux
-ML/*.pkl
-
-# Notebooks temporaires
 .ipynb_checkpoints/
+
+# macOS
+.DS_Store
